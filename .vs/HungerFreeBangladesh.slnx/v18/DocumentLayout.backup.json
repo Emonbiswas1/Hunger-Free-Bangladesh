@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\services\\distributionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\services\\distributionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\services\\collectrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\services\\collectrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\applayer\\controllers\\collectrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|solutionrelative:applayer\\controllers\\collectrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\dal\\repository\\collectrequestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\collectrequestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\applayer\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|solutionrelative:applayer\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\applayer\\controllers\\distributioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|solutionrelative:applayer\\controllers\\distributioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\dal\\repository\\distributionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\distributionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\applayer\\controllers\\restaurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|solutionrelative:applayer\\controllers\\restaurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\services\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\services\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\dal\\repository\\restaurantrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\restaurantrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\dal\\repository\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\applayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|solutionrelative:applayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\models\\distributionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\models\\distributionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\models\\collectrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\models\\collectrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\dal\\ef\\tables\\collectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\tables\\collectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\models\\restaurantmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\models\\restaurantmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\dal\\ef\\tables\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\tables\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\applayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|solutionrelative:applayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|d:\\11th semester\\advanced programming with .net\\ngomanagementsystem\\applayer\\applayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A0B3B6C2-3339-9CB5-77E7-F31BED4D1906}|AppLayer\\AppLayer.csproj|solutionrelative:applayer\\applayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "AppLayer\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "AppLayer\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T20:41:40.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CollectRequestService.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Services\\CollectRequestService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\CollectRequestService.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Services\\CollectRequestService.cs*",
+              "RelativeToolTip": "BLL\\Services\\CollectRequestService.cs*",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAywDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:15:00.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DistributionService.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Services\\DistributionService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\DistributionService.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Services\\DistributionService.cs*",
+              "RelativeToolTip": "BLL\\Services\\DistributionService.cs*",
+              "ViewState": "AgIAABcAAAAAAAAAAAAzwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:18:18.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\EmployeeService.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "BLL\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA0wDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:19:59.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CollectRequestController.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Controllers\\CollectRequestController.cs",
+              "RelativeDocumentMoniker": "AppLayer\\Controllers\\CollectRequestController.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Controllers\\CollectRequestController.cs*",
+              "RelativeToolTip": "AppLayer\\Controllers\\CollectRequestController.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T20:24:32.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CollectRequestRepo.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\Repository\\CollectRequestRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\CollectRequestRepo.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\Repository\\CollectRequestRepo.cs*",
+              "RelativeToolTip": "DAL\\Repository\\CollectRequestRepo.cs*",
+              "ViewState": "AgIAADoAAAAAAAAAAAAIwEMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T16:55:37.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DistributionController.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Controllers\\DistributionController.cs",
+              "RelativeDocumentMoniker": "AppLayer\\Controllers\\DistributionController.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Controllers\\DistributionController.cs",
+              "RelativeToolTip": "AppLayer\\Controllers\\DistributionController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T20:40:27.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DistributionRepo.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\Repository\\DistributionRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\DistributionRepo.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\Repository\\DistributionRepo.cs",
+              "RelativeToolTip": "DAL\\Repository\\DistributionRepo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T17:57:43.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RestaurantController.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Controllers\\RestaurantController.cs",
+              "RelativeDocumentMoniker": "AppLayer\\Controllers\\RestaurantController.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Controllers\\RestaurantController.cs",
+              "RelativeToolTip": "AppLayer\\Controllers\\RestaurantController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwDcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T20:42:50.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RestaurantService.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Services\\RestaurantService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\RestaurantService.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Services\\RestaurantService.cs",
+              "RelativeToolTip": "BLL\\Services\\RestaurantService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:20:44.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RestaurantRepo.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\Repository\\RestaurantRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\RestaurantRepo.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\Repository\\RestaurantRepo.cs",
+              "RelativeToolTip": "DAL\\Repository\\RestaurantRepo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAtwCsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T17:45:11.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeRepo.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\Repository\\EmployeeRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\EmployeeRepo.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\Repository\\EmployeeRepo.cs",
+              "RelativeToolTip": "DAL\\Repository\\EmployeeRepo.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvzMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T17:17:07.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "BLL\\MappingProfile.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\MappingProfile.cs",
+              "RelativeToolTip": "BLL\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T11:27:28.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Program.cs",
+              "RelativeDocumentMoniker": "AppLayer\\Program.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\Program.cs",
+              "RelativeToolTip": "AppLayer\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T11:29:01.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DistributionModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Models\\DistributionModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\DistributionModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Models\\DistributionModel.cs",
+              "RelativeToolTip": "BLL\\Models\\DistributionModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T18:09:45.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeeModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Models\\EmployeeModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\EmployeeModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Models\\EmployeeModel.cs",
+              "RelativeToolTip": "BLL\\Models\\EmployeeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T18:10:09.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CollectRequestModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Models\\CollectRequestModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\CollectRequestModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Models\\CollectRequestModel.cs",
+              "RelativeToolTip": "BLL\\Models\\CollectRequestModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T18:09:15.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CollectRequest.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\EF\\Tables\\CollectRequest.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\CollectRequest.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\EF\\Tables\\CollectRequest.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\CollectRequest.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T12:01:52.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-24T11:27:49.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RestaurantModel.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Models\\RestaurantModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\RestaurantModel.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\Models\\RestaurantModel.cs",
+              "RelativeToolTip": "BLL\\Models\\RestaurantModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T18:10:37.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\EF\\Tables\\Employee.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\Employee.cs",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\DAL\\EF\\Tables\\Employee.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\Employee.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T18:11:13.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\appsettings.json",
+              "RelativeDocumentMoniker": "AppLayer\\appsettings.json",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\appsettings.json",
+              "RelativeToolTip": "AppLayer\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-24T11:28:58.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BLL.csproj",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-24T11:04:44.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppLayer.csproj",
+              "DocumentMoniker": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\AppLayer.csproj",
+              "RelativeDocumentMoniker": "AppLayer\\AppLayer.csproj",
+              "ToolTip": "D:\\11th SEMESTER\\ADVANCED PROGRAMMING WITH .NET\\NgoManagementSystem\\AppLayer\\AppLayer.csproj",
+              "RelativeToolTip": "AppLayer\\AppLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-24T11:04:31.572Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

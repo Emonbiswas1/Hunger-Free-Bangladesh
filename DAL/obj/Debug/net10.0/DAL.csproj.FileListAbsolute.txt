@@ -1,0 +1,14 @@
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\bin\Debug\net10.0\DAL.deps.json
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\bin\Debug\net10.0\DAL.runtimeconfig.json
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\bin\Debug\net10.0\DAL.dll
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\bin\Debug\net10.0\DAL.pdb
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\DAL.csproj.AssemblyReference.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\DAL.AssemblyInfoInputs.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\DAL.AssemblyInfo.cs
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\DAL.csproj.CoreCompileInputs.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\DAL.dll
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\refint\DAL.dll
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\DAL.pdb
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\DAL.genruntimeconfig.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\DAL\obj\Debug\net10.0\ref\DAL.dll

@@ -1,0 +1,15 @@
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\bin\Debug\net10.0\BLL.deps.json
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\bin\Debug\net10.0\BLL.dll
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\bin\Debug\net10.0\BLL.pdb
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\bin\Debug\net10.0\DAL.dll
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\bin\Debug\net10.0\DAL.pdb
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\BLL.csproj.AssemblyReference.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\BLL.AssemblyInfoInputs.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\BLL.AssemblyInfo.cs
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\BLL.csproj.CoreCompileInputs.cache
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\BLL.csproj.Up2Date
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\BLL.dll
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\refint\BLL.dll
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\BLL.pdb
+D:\11th SEMESTER\ADVANCED PROGRAMMING WITH .NET\NgoManagementSystem\BLL\obj\Debug\net10.0\ref\BLL.dll
